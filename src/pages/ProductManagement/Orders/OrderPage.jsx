@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Button, Space, message } from 'antd';
-import OrderTable from './OrderTable';
+import OrderTable from './OrderTable.jsx';
 import OrderFormModal from './OrderFormModal';
 import OrderDetailModal from './OrderDetailModal';
 

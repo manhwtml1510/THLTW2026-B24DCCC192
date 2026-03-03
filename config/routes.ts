@@ -27,6 +27,18 @@ export default [
 		icon: 'HomeOutlined',
 	},
 	{
+		path: '/studycheck',
+		name: 'StudyCheck',
+		component: './StudyCheck',
+		icon: 'BookOutlined',
+	},
+	{
+		path: '/RandomNum',
+		name: 'Game đoán số',
+		component: './RandomNum',
+		icon: 'rocket',
+	},
+	{
 		path: '/gioi-thieu',
 		name: 'About',
 		component: './TienIch/GioiThieu',
