@@ -27,6 +27,18 @@ export default [
 		icon: 'HomeOutlined',
 	},
 	{
+		path: '/questionbank',
+		name: 'Ngân hàng câu hỏi',
+		component: './QuestionBank',
+		icon: 'ReadOutlined',
+	},
+	{
+		path:'/KeoBuaBao',
+		name:'Game Kéo búa bao',
+		component:'./KeoBuaBao',
+		icon:'ScissorOutlined',
+	},
+	{
 		path: '/studycheck',
 		name: 'StudyCheck',
 		component: './StudyCheck',
