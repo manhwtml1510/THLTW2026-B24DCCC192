@@ -27,6 +27,12 @@ export default [
 		icon: 'HomeOutlined',
 	},
 	{
+		path: '/booking',
+		name: 'Booking',
+		component: './BookingWeb',
+		icon: 'CalendarOutlined',
+	},
+	{
 		path: '/questionbank',
 		name: 'Ngân hàng câu hỏi',
 		component: './QuestionBank',
