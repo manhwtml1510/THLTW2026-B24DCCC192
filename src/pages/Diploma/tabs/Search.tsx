@@ -52,7 +52,6 @@ const Search: React.FC<Props> = ({ data, setData }) => {
 
     setResult(res);
 
-    // ===== GHI LOG =====
     const logs = res.map((d: any) => ({
       decisionId: d.decisionId,
       time: Date.now()
