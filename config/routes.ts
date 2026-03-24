@@ -27,6 +27,12 @@ export default [
 		icon: 'HomeOutlined',
 	},
 	{
+		path: '/diploma',
+		name: 'Diploma',
+		component: './Diploma',
+		icon: 'FileTextOutlined',
+	},
+	{
 		path: '/booking',
 		name: 'Booking',
 		component: './BookingWeb',
