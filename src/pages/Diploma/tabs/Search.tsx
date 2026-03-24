@@ -7,7 +7,6 @@ import {
   message
 } from "antd";
 import { useState } from "react";
-import moment from "moment";
 
 interface Props {
   data: any;
