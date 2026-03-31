@@ -27,6 +27,12 @@ export default [
 		icon: 'HomeOutlined',
 	},
 	{
+		path: '/clubmanagement',
+		name: 'Quản lý CLB',
+		component: './ClubManagement',
+		icon: 'TeamOutlined',
+	},
+	{
 		path: '/diploma',
 		name: 'Diploma',
 		component: './Diploma',
