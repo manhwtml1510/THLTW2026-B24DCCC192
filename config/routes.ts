@@ -27,6 +27,12 @@ export default [
 		icon: 'HomeOutlined',
 	},
 	{
+		path: '/travelapp',
+		name: 'TravelApp',
+		component: './TravelApp',
+		icon: 'CarOutlined',
+	},
+	{
 		path: '/clubmanagement',
 		name: 'Quản lý CLB',
 		component: './ClubManagement',
