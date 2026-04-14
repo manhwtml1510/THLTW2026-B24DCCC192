@@ -27,6 +27,12 @@ export default [
 		icon: 'HomeOutlined',
 	},
 	{
+		path: '/online-study',
+		name: 'Online Study',
+		component: './OnlineStudy',
+		icon: 'ReadOutlined',
+	},
+	{
 		path: '/travelapp',
 		name: 'TravelApp',
 		component: './TravelApp',
