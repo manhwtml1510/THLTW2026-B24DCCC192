@@ -1,4 +1,5 @@
 ﻿import component from "@/locales/en-US/component";
+import path from "path";
 
 export default [
 	{
@@ -25,6 +26,45 @@ export default [
 		name: 'Dashboard',
 		component: './TrangChu',
 		icon: 'HomeOutlined',
+	},
+	{
+		path: '/blog',
+		name: 'Blog',
+		icon: 'ReadOutlined',
+		routes: [
+			{
+			path: '/blog',
+			name: 'Trang chủ',
+			component: './Bloger/index',
+			},
+			{
+			path: '/blog/detail/:id',
+			component: './Bloger/detail',
+			hideInMenu: true,
+			},
+			{
+			path: '/blog/about',
+			name: 'Giới thiệu',
+			component: './Bloger/about',
+			},
+			{
+			path: '/blog/admin',
+			name: 'Quản lý',
+			icon: 'SettingOutlined',
+			routes: [
+				{
+				path: '/blog/admin/posts',
+				name: 'Bài viết',
+				component: './Bloger/admin/posts',
+				},
+				{
+				path: '/blog/admin/tags',
+				name: 'Tags',
+				component: './Bloger/admin/tags',
+				},
+			],
+			},
+		],
 	},
 	{
 		path: '/online-study',
