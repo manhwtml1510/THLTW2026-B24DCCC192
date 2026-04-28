@@ -28,6 +28,12 @@ export default [
 		icon: 'HomeOutlined',
 	},
 	{
+		path: '/fitnessapp',
+		name: 'FitnessApp',
+		component: './FitnessApp',
+		icon: 'HeartOutlined',
+	},
+	{
 		path: '/blog',
 		name: 'Blog',
 		icon: 'ReadOutlined',
