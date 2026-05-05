@@ -28,6 +28,12 @@ export default [
 		icon: 'HomeOutlined',
 	},
 	{
+		path: '/taskmanager',
+		name: 'Task Manager',
+		component: './TaskManager',
+		icon: 'CheckSquareOutlined',
+	},
+	{
 		path: '/fitnessapp',
 		name: 'FitnessApp',
 		component: './FitnessApp',
